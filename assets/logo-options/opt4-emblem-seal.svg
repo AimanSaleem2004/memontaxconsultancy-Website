@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Memon Tax Consultancy — circular seal">
+  <defs>
+    <linearGradient id="o4bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7B2D3A"/><stop offset="1" stop-color="#2A1216"/>
+    </linearGradient>
+    <path id="o4top" d="M 13 32 A 19 19 0 0 1 51 32" fill="none"/>
+    <path id="o4bot" d="M 13 33 A 19 19 0 0 0 51 33" fill="none"/>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#o4bg)"/>
+  <circle cx="32" cy="32" r="27.5" fill="none" stroke="#C79A54" stroke-width="1.4" opacity="0.9"/>
+  <circle cx="32" cy="32" r="16.5" fill="none" stroke="#C79A54" stroke-width="0.9" opacity="0.7"/>
+  <text font-family="Georgia, serif" font-size="4.6" font-weight="bold" letter-spacing="0.6" fill="#EAD199">
+    <textPath href="#o4top" startOffset="50%" text-anchor="middle">MEMON TAX CONSULTANCY</textPath>
+  </text>
+  <text font-family="Georgia, serif" font-size="4.6" font-weight="bold" letter-spacing="1.2" fill="#EAD199">
+    <textPath href="#o4bot" startOffset="50%" text-anchor="middle">KARACHI</textPath>
+  </text>
+  <circle cx="9.5" cy="32.5" r="1" fill="#C79A54"/>
+  <circle cx="54.5" cy="32.5" r="1" fill="#C79A54"/>
+  <text x="32" y="37.5" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" letter-spacing="0.5" fill="#EAD199" text-anchor="middle">MTC</text>
+</svg>

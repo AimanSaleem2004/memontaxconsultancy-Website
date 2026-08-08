@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460" role="img" aria-label="Illustration of tax and accounting documents">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7B2D3A"/>
+      <stop offset="1" stop-color="#4A1A22"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef4f5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="460" rx="20" fill="url(#bg)"/>
+
+  <!-- soft circles -->
+  <circle cx="500" cy="80" r="120" fill="#ffffff" opacity="0.05"/>
+  <circle cx="90" cy="400" r="90" fill="#ffffff" opacity="0.05"/>
+
+  <!-- back document -->
+  <g transform="rotate(-6 210 240)">
+    <rect x="120" y="120" width="220" height="270" rx="12" fill="url(#paper)"/>
+    <rect x="145" y="150" width="120" height="14" rx="7" fill="#7B2D3A" opacity="0.85"/>
+    <rect x="145" y="180" width="170" height="9" rx="4.5" fill="#94a3b8"/>
+    <rect x="145" y="198" width="150" height="9" rx="4.5" fill="#94a3b8"/>
+    <rect x="145" y="216" width="165" height="9" rx="4.5" fill="#94a3b8"/>
+    <rect x="145" y="250" width="60" height="40" rx="6" fill="#C79A54" opacity="0.2"/>
+    <rect x="215" y="250" width="60" height="40" rx="6" fill="#C79A54" opacity="0.25"/>
+    <rect x="145" y="310" width="140" height="9" rx="4.5" fill="#cbd5e1"/>
+    <rect x="145" y="328" width="110" height="9" rx="4.5" fill="#cbd5e1"/>
+  </g>
+
+  <!-- front document -->
+  <g transform="rotate(5 380 250)">
+    <rect x="290" y="130" width="220" height="270" rx="12" fill="url(#paper)"/>
+    <rect x="315" y="160" width="100" height="14" rx="7" fill="#C79A54"/>
+    <rect x="315" y="192" width="170" height="9" rx="4.5" fill="#94a3b8"/>
+    <rect x="315" y="210" width="150" height="9" rx="4.5" fill="#94a3b8"/>
+    <!-- bar chart -->
+    <rect x="320" y="300" width="24" height="50" rx="4" fill="#7B2D3A" opacity="0.7"/>
+    <rect x="356" y="280" width="24" height="70" rx="4" fill="#C79A54"/>
+    <rect x="392" y="255" width="24" height="95" rx="4" fill="#C79A54"/>
+    <rect x="428" y="235" width="24" height="115" rx="4" fill="#7B2D3A"/>
+    <path d="M320 300 L368 280 L404 250 L452 232" fill="none" stroke="#C79A54" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- check badge -->
+  <g transform="translate(430 90)">
+    <circle r="40" fill="#C79A54"/>
+    <path d="M-16 2 L-4 14 L18 -12" fill="none" stroke="#7B2D3A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

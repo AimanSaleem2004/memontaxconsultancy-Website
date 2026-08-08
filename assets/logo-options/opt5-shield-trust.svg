@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Memon Tax Consultancy — shield monogram">
+  <defs>
+    <linearGradient id="o5bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7B2D3A"/><stop offset="1" stop-color="#2A1216"/>
+    </linearGradient>
+    <linearGradient id="o5gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAD199"/><stop offset="1" stop-color="#B98F45"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4 L54 10 L54 30 C54 45 45 53 32 60 C19 53 10 45 10 30 L10 10 Z"
+        fill="url(#o5bg)" stroke="url(#o5gold)" stroke-width="2"/>
+  <rect x="24" y="24" width="16" height="1.5" rx="0.75" fill="#C79A54"/>
+  <text x="32" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="bold" letter-spacing="0.5" fill="url(#o5gold)" text-anchor="middle">MTC</text>
+  <rect x="22" y="42" width="20" height="1.5" rx="0.75" fill="#C79A54"/>
+</svg>

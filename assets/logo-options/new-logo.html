@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memon Tax Consultancy — New Logo</title>
+  <style>
+    :root{ --burgundy:#7B2D3A; --gold:#C79A54; --ivory:#F7F3F1; }
+    *{ box-sizing:border-box; }
+    body{ margin:0; font-family:'Segoe UI',Arial,sans-serif; background:var(--ivory); color:#241A1C; }
+    header{ background:var(--burgundy); color:#fff; padding:26px 20px; text-align:center; }
+    header h1{ margin:0; font-size:1.4rem; }
+    .wrap{ max-width:900px; margin:0 auto; padding:26px 18px 60px; }
+    .row{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px; }
+    @media(max-width:640px){ .row{ grid-template-columns:1fr; } }
+    .panel{ border-radius:16px; padding:26px; display:flex; align-items:center; justify-content:center; gap:22px; flex-wrap:wrap; }
+    .panel.light{ background:#fff; border:1px solid #ece2df; }
+    .panel.dark{ background:var(--burgundy); }
+    .panel img.big{ width:120px; height:120px; }
+    .panel img.mid{ width:56px; height:56px; }
+    .panel img.small{ width:28px; height:28px; }
+    .lbl{ text-align:center; font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:#a08f92; margin:2px 0 6px; }
+    .navbar{ background:var(--burgundy); border-radius:16px; padding:16px 22px; display:flex; align-items:center; gap:14px; }
+    .navbar img{ width:46px; height:46px; }
+    .navbar .name{ color:#fff; font-weight:800; font-size:1.15rem; line-height:1; }
+    .navbar .sub{ display:block; color:#E0C088; font-size:.66rem; letter-spacing:.18em; text-transform:uppercase; margin-top:5px; }
+    .note{ background:#fff8ee; border:1px solid #eaddc2; border-radius:12px; padding:14px 18px; font-size:.92rem; color:#6b5a3a; margin-top:20px; }
+  </style>
+</head>
+<body>
+  <header><h1>Memon Tax Consultancy — New Logo</h1></header>
+  <div class="wrap">
+
+    <p class="lbl">Large — on light &amp; dark</p>
+    <div class="row">
+      <div class="panel light"><img class="big" src="logo.svg" alt="logo large light"></div>
+      <div class="panel dark"><img class="big" src="logo.svg" alt="logo large dark"></div>
+    </div>
+
+    <p class="lbl">Header &amp; browser-tab sizes</p>
+    <div class="row">
+      <div class="panel light"><img class="mid" src="logo.svg" alt=""><img class="small" src="../favicon.svg" alt=""></div>
+      <div class="panel dark"><img class="mid" src="logo.svg" alt=""><img class="small" src="../favicon.svg" alt=""></div>
+    </div>
+
+    <p class="lbl">As it appears in your website header</p>
+    <div class="navbar">
+      <img src="logo.svg" alt="">
+      <span><span class="name">Memon Tax Consultancy</span><span class="sub">Tax · Accounts · Advisory</span></span>
+    </div>
+
+    <div class="note">
+      This is the new logo: a bold <b>M</b> with a rising <b>gold growth arrow</b> on a
+      glossy burgundy tile. If you like it, it's already applied to the live site — open
+      <b>http://localhost:5500/</b>. Want it brighter, a different symbol, or the letters
+      “MTC” added back? Just tell me.
+    </div>
+  </div>
+</body>
+</html>

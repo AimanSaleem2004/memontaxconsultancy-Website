@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memon Tax Consultancy — Logo Options</title>
+  <style>
+    :root{ --burgundy:#7B2D3A; --gold:#C79A54; --ivory:#F7F3F1; --plum:#241A1C; }
+    *{ box-sizing:border-box; }
+    body{ margin:0; font-family:'Segoe UI',Arial,sans-serif; background:var(--ivory); color:var(--plum); }
+    header{ background:var(--burgundy); color:#fff; padding:28px 20px; text-align:center; }
+    header h1{ margin:0 0 6px; font-size:1.5rem; letter-spacing:.5px; }
+    header p{ margin:0; opacity:.85; font-size:.95rem; }
+    .wrap{ max-width:1000px; margin:0 auto; padding:26px 18px 60px; }
+    .card{ background:#fff; border:1px solid #ece2df; border-radius:16px; padding:22px; margin-bottom:22px; box-shadow:0 8px 24px rgba(42,18,22,.06); }
+    .card h2{ margin:0 0 4px; font-size:1.15rem; color:var(--burgundy); }
+    .card .desc{ margin:0 0 16px; font-size:.9rem; color:#7c6a6d; }
+    .rows{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    @media (max-width:640px){ .rows{ grid-template-columns:1fr; } }
+    .panel{ border-radius:12px; padding:18px; display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
+    .panel.light{ background:var(--ivory); border:1px solid #e7dcd8; }
+    .panel.dark{ background:var(--burgundy); }
+    .panel.dark .lbl,.panel.dark .lockup .name{ color:#fff; }
+    .panel.dark .lockup .sub{ color:#E0C088; }
+    .sizes{ display:flex; align-items:center; gap:16px; }
+    .sizes img.s1{ width:24px; height:24px; }
+    .sizes img.s2{ width:44px; height:44px; }
+    .sizes img.s3{ width:80px; height:80px; }
+    .lbl{ font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:#a08f92; margin-bottom:8px; }
+    .lockup{ display:flex; align-items:center; gap:12px; }
+    .lockup img{ width:44px; height:44px; }
+    .lockup .name{ font-weight:800; font-size:1.05rem; line-height:1; color:var(--burgundy); }
+    .lockup .sub{ display:block; font-size:.62rem; text-transform:uppercase; letter-spacing:.18em; color:var(--gold); margin-top:4px; }
+    .colgroup{ display:flex; flex-direction:column; }
+    .note{ background:#fff8ee; border:1px solid #eaddc2; border-radius:12px; padding:16px 18px; font-size:.92rem; color:#6b5a3a; }
+    code{ background:#f0e6d6; padding:1px 6px; border-radius:5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Memon Tax Consultancy — Logo Options</h1>
+    <p>Compare all 5 · each shown at tab / header / large size, on light &amp; dark, and as the header lockup</p>
+  </header>
+  <div class="wrap">
+    <div class="note" style="margin-bottom:22px;">
+      Tell me the <b>option number</b> you like best (e.g. “Option 3”). I’ll apply it to the
+      real logo &amp; browser-tab icon everywhere. Want a mix (e.g. “Option 2 letters but Option 5 shield”)? Just say so.
+    </div>
+
+    <!-- cards injected below -->
+    <div id="cards"></div>
+  </div>
+
+  <script>
+    var opts = [
+      { n:1, file:'opt1-refined-monogram.svg', title:'Option 1 — Refined MTC monogram',
+        desc:'Serif MTC with gold gradient, thin frame and top/bottom rules. Classic & corporate (this is close to the current logo, polished).' },
+      { n:2, file:'opt2-geometric-sans.svg', title:'Option 2 — Geometric sans monogram',
+        desc:'MTC in a clean modern sans-serif with a gold underline. Crisper and more contemporary.' },
+      { n:3, file:'opt3-monogram-symbol.svg', title:'Option 3 — “M” + growth arrow',
+        desc:'Icon-first: a bold M with a gold upward arrow = financial growth. Most distinctive; reads well tiny.' },
+      { n:4, file:'opt4-emblem-seal.svg', title:'Option 4 — Circular seal / emblem',
+        desc:'MTC in a ring with “MEMON TAX CONSULTANCY · KARACHI” curved around it. Premium, official, law-firm feel.' },
+      { n:5, file:'opt5-shield-trust.svg', title:'Option 5 — Shield / trust mark',
+        desc:'MTC inside a gold-edged shield = trust, protection, compliance.' }
+    ];
+    function sizes(file){
+      return '<div class="colgroup"><span class="lbl">Sizes</span><div class="sizes">'+
+        '<img class="s1" src="'+file+'" alt=""><img class="s2" src="'+file+'" alt=""><img class="s3" src="'+file+'" alt=""></div></div>';
+    }
+    function lockup(file){
+      return '<div class="colgroup"><span class="lbl">Header lockup</span><div class="lockup">'+
+        '<img src="'+file+'" alt=""><span><span class="name">Memon Tax Consultancy</span>'+
+        '<span class="sub">Tax · Accounts · Advisory</span></span></div></div>';
+    }
+    var html = '';
+    opts.forEach(function(o){
+      html += '<div class="card"><h2>'+o.title+'</h2><p class="desc">'+o.desc+'</p><div class="rows">'+
+        '<div class="panel light">'+sizes(o.file)+'</div>'+
+        '<div class="panel dark">'+sizes(o.file)+'</div>'+
+        '<div class="panel light">'+lockup(o.file)+'</div>'+
+        '<div class="panel dark">'+lockup(o.file)+'</div>'+
+        '</div></div>';
+    });
+    document.getElementById('cards').innerHTML = html;
+  </script>
+</body>
+</html>

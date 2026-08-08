@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Memon Tax Consultancy — M growth mark">
+  <defs>
+    <linearGradient id="o3bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7B2D3A"/><stop offset="1" stop-color="#2A1216"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#o3bg)"/>
+  <!-- bold M letterform -->
+  <path d="M16 46 L16 20 L32 37 L48 20 L48 46" fill="none" stroke="#F3E6C6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- gold upward growth arrow rising from the M's right peak -->
+  <path d="M40 26 L48 18 L56 10" fill="none" stroke="#C79A54" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 10 L56 10 L56 16" fill="none" stroke="#C79A54" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
